@@ -1,0 +1,44 @@
+SCHOOL PORTAL - START HERE (Windows laptop)
+=============================================
+
+You only do STEP 1 and STEP 2 one time.
+
+STEP 1 - Install Node.js (free, one time)
+  a) Open https://nodejs.org in your browser.
+  b) Click the big green download button.
+  c) Open the file that downloads. Keep clicking Next, then Finish.
+
+STEP 2 - Unzip the portal (one time)
+  a) Right-click school-portal.zip and choose "Extract All".
+  b) Choose a place you will remember, for example the Desktop. Click Extract.
+  c) Open the new school-portal folder.
+
+STEP 3 - Start the portal (every time you want to use it)
+  a) Double-click  START-SCHOOL-PORTAL.bat
+  b) The first time, it shows a username and a temporary password. WRITE THEM DOWN.
+  c) Your browser opens the portal. Sign in with that username and password.
+     It will ask you to choose your own new password.
+  d) Then delete the file FIRST-LOGIN.txt from the folder.
+
+IMPORTANT
+  - Keep the black window open while people use the portal. Closing it switches the portal off.
+  - Phones and laptops on the SAME school WiFi can open the address the black window shows,
+    for example  http://192.168.1.20:3000
+  - This works inside the school only. To let parents use it from home, the portal must be put
+    on the internet (a rented server). Ask me and I will guide you.
+
+SETTING UP THE SCHOOL (first time, in this order, from the menu on the left)
+  1. School settings    - school name, motto, lesson times
+  2. Classes & subjects - add classes (choose 8-4-4 or CBC), subjects, class teachers
+  3. Staff & parents    - add each teacher, give them their temporary password
+  4. Classes & subjects - under "Who teaches what", assign each teacher
+  5. Terms & exams      - add the term and click "Make current"
+  6. Students           - "Import from CSV" to load all students from Excel
+  7. Timetable          - fill in each class timetable
+
+BACKUPS - VERY IMPORTANT
+  Double-click BACKUP-SCHOOL-DATA.bat every week. Copy the folder data\backups to a flash disk.
+  If the laptop breaks and you have no backup, all school records are lost.
+
+TRY IT FIRST WITH SAMPLE DATA
+  Ask me and I will give you a demo copy with sample students so you can practise.

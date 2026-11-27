@@ -1,0 +1,14 @@
+{
+  "name": "school-portal",
+  "version": "1.0.0",
+  "description": "Self-hosted school portal for secondary schools (8-4-4 and CBC grading)",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "seed": "node --disable-warning=ExperimentalWarning seed.js",
+    "init-admin": "node --disable-warning=ExperimentalWarning init-admin.js",
+    "backup": "node --disable-warning=ExperimentalWarning backup.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/api.test.js"
+  }
+}
